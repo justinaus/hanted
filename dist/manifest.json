@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "원티드 공고 숨기기",
+  "version": "1.0",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.wanted.co.kr/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
