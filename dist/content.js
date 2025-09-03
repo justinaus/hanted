@@ -28,7 +28,7 @@ function dimJobs() {
     if (link) {
       const jobId = link.href.match(/\/wd\/(\d+)/)?.[1];
       if (jobId && dimmedJobs.includes(jobId)) {
-        card.style.opacity = '0.5';
+        card.style.opacity = '0.6';
       }
     }
   });
@@ -49,7 +49,8 @@ function hideJobs() {
     if (link) {
       const jobId = link.href.match(/\/wd\/(\d+)/)?.[1];
       if (jobId && hiddenJobs.includes(jobId)) {
-        card.style.display = 'none';
+        // card.style.display = 'none';
+        card.style.opacity = '0.2';
       }
     }
   });
@@ -90,7 +91,7 @@ function addButtons() {
     
     // 투명도 버튼
     const dimBtn = document.createElement('button');
-    dimBtn.innerHTML = '🔻';
+    dimBtn.innerHTML = '🔺';
     dimBtn.className = 'dim-btn';
     dimBtn.style.cssText = `
       position: absolute;
